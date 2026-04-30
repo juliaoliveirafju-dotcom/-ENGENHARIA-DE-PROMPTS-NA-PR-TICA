@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Expo 2026 - O Futuro da Tecnologia</title>
+    <style>
+        :root {
+            --bg: #0b0e14;
+            --header: #161b22;
+            --accent: #00d4ff;
+            --text: #e0e6ed;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--header);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--accent);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--accent); }
+        nav a { color: #8b949e; text-decoration: none; margin-left: 20px; font-size: 0.9rem; text-transform: uppercase; }
+        nav a:hover { color: var(--accent); }
+
+        .hero {
+            padding: 100px 5%;
+            text-align: center;
+            background: linear-gradient(180deg, #161b22 0%, #0b0e14 100%);
+        }
+        .hero h1 { font-size: 3rem; margin: 0; color: #fff; }
+        .hero p { font-size: 1.2rem; color: var(--accent); }
+
+        section { padding: 60px 5%; }
+        h2 { font-size: 2rem; color: #fff; border-left: 4px solid var(--accent); padding-left: 15px; margin-bottom: 30px; }
+
+        .card { background: #161b22; padding: 25px; border-radius: 10px; border: 1px solid #30363d; margin-bottom: 20px; }
+        .card h3 { color: var(--accent); margin-top: 0; }
+
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        td { padding: 15px; border-bottom: 1px solid #30363d; }
+        .time { width: 100px; color: var(--accent); font-weight: bold; }
+        .day-label { background: #21262d; padding: 8px 15px; border-radius: 5px; color: #ffca28; display: inline-block; margin: 20px 0 10px; font-weight: bold; }
+
+        footer { background: #0d1117; padding: 50px 5%; text-align: center; border-top: 1px solid #30363d; }
+        .btn { background: var(--accent); color: #000; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; display: inline-block; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">TECH EXPO 2026</div>
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#programacao">Programação</a>
+        <a href="#contato">Contato</a>
+    </nav>
+</header>
+
+<section id="inicio" class="hero">
+    <h1>O Futuro da Tecnologia</h1>
+    <p>Evento Híbrido: Presencial em São Paulo & Online para o Mundo</p>
+    <a href="#" class="btn">GARANTIR MINHA VAGA</a>
+</section>
+
+<section id="sobre">
+    <h2>Sobre o Evento</h2>
+    <div class="card">
+        <h3>Inovação sem Fronteiras</h3>
+        <p>A Tech Expo 2026 une os maiores especialistas do mercado para discutir tendências, carreira e desenvolvimento. Participe presencialmente no <strong>Centro de Convenções de São Paulo</strong> ou através de nossa plataforma online exclusiva.</p>
+    </div>
+</section>
+
+<section id="programacao">
+    <h2>Programação</h2>
+
+    <div class="day-label">DIA 1 – ABERTURA E TENDÊNCIAS</div>
+    <table>
+        <tr><td class="time">09:00</td><td>Credenciamento</td></tr>
+        <tr><td class="time">10:00</td><td>Palestra: “O futuro da tecnologia”</td></tr>
+        <tr><td class="time">11:30</td><td>Painel sobre Inteligência Artificial</td></tr>
+        <tr><td class="time">14:00</td><td>Workshop: Introdução ao desenvolvimento web</td></tr>
+        <tr><td class="time">16:00</td><td>Networking</td></tr>
+    </table>
+
+    <div class="day-label">DIA 2 – PRÁTICA E MERCADO</div>
+    <table>
+        <tr><td class="time">09:00</td><td>Palestra: Carreira em tecnologia</td></tr>
+        <tr><td class="time">11:00</td><td>Oficina de UX/UI</td></tr>
+        <tr><td class="time">14:00</td><td>Hackathon (início)</td></tr>
+        <tr><td class="time">18:00</td><td>Mentorias com profissionais</td></tr>
+    </table>
+
+    <div class="day-label">DIA 3 – INOVAÇÃO E ENCERRAMENTO</div>
+    <table>
+        <tr><td class="time">09:00</td><td>Continuação do Hackathon</td></tr>
+        <tr><td class="time">13:00</td><td>Apresentação dos projetos</td></tr>
+        <tr><td class="time">15:00</td><td>Premiação</td></tr>
+        <tr><td class="time">16:00</td><td>Encerramento</td></tr>
+    </table>
+</section>
+
+<footer id="contato">
+    <h2>Contato</h2>
+    <p>📧 contato@techexpo2026.com.br | 📞 (11) 4002-8922</p>
+    <p>São Paulo, Brasil</p>
+    <p style="font-size: 0.8rem; color: #484f58; margin-top: 20px;">&copy; 2026 Tech Expo. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
